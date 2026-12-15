@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Project Phoenix Gizlilik Politikası</title>
+<style>body{font:16px/1.65 system-ui,sans-serif;max-width:780px;margin:36px auto;padding:0 18px;color:#222}h1,h2{line-height:1.2}a{color:#245f9e}</style></head><body>
+<h1>Project Phoenix Gizlilik Politikası</h1>
+<p><strong>Son güncelleme:</strong> 14 Aralık 2026</p>
+<h2>Uygulamanın işlevleri</h2>
+<p>Project Phoenix, Android uygulamalarını listeleyen ve açan bir oyun kütüphanesi, cihaz üzerinde çalışan bir dosya yöneticisi ve aynı yerel ağdaki uyumlu cihazlar arasında dosya gönderip almaya yarayan Phoenix Yakın Paylaşım özelliği içerir.</p>
+<h2>Cihaz ve uygulama bilgileri</h2>
+<p>Uygulama listesi, uygulama adları/simgeleri/kategorileri ve cihaz modeli, Android sürümü, işlemci mimarisi, çekirdek sayısı, bellek ve grafik özellikleri cihaz üzerinde okunur. Favoriler, dosya favorileri, klasör yer imleri, yerel profiller ve bazı görünüm tercihleri uygulamanın özel depolama alanında saklanır.</p>
+<h2>Dosya yöneticisi</h2>
+<p>Kullanıcı Android'in Tüm dosyalara erişim özel iznini etkinleştirirse Phoenix paylaşılan depolamadaki erişilebilir dosya ve klasörleri listeler; kullanıcı tarafından başlatılan açma, kopyalama, taşıma, yeniden adlandırma, silme ve arşiv işlemlerini cihaz üzerinde yürütür. ZIP, AES-256 korumalı ZIP, 7z, RAR çıkarma, TAR ve desteklenen sıkıştırılmış TAR biçimleri cihaz üzerinde işlenir. Arşivlerin içeriği geliştiriciye veya bir bulut sunucusuna yüklenmez.</p>
+<p>Android/data ve Android/obb klasörleri için ayrı ve isteğe bağlı Shizuku/Sui entegrasyonu bulunur. Bu özellik yalnızca kullanıcı Shizuku hizmetini başlatmış ve Phoenix'e açıkça izin vermişse çalışır. Erişim, bu iki klasör ağacıyla sınırlandırılır; Phoenix bu izin olmadan normal dosya yöneticisini çalıştırmaya devam eder. Shizuku hizmetinin root veya ADB/shell yetkisiyle çalışması, kullanıcının cihazındaki Shizuku/Sui kurulumuna bağlıdır. Seçilen dosya ve klasörler cihaz üzerinde listelenir, kopyalanır, yeniden adlandırılır veya silinir; bu içerikler Phoenix sunucusuna gönderilmez.</p>
+<h2>Phoenix Yakın Paylaşım — yerel ağ erişimi</h2>
+<p>Yakın Paylaşım özelliği, aynı yerel ağdaki uyumlu cihazları bulmak ve doğrudan dosya aktarımı yapmak için Android'in INTERNET, ağ durumu, Wi-Fi durumu ve multicast izinlerini kullanır. Bu ağ erişimi, Phoenix'in dosyaları geliştiriciye veya Phoenix bulutuna yüklediği anlamına gelmez; uygulamada merkezi bir aktarım sunucusu yoktur.</p>
+<p>Cihaz keşfinde Phoenix; cihaz takma adı, cihaz modeli, protokol sürümü, bağlantı portu ve bağlantı türü/parmak izi gibi teknik bilgileri yerel ağa duyurur. Dosya göndermeyi seçtiğinizde dosya adı, boyutu, MIME türü ve gerekli aktarım bilgileri seçtiğiniz alıcı cihaza iletilir. Dosya içeriği doğrudan seçilen cihazla aktarılır.</p>
+<p>Gelen dosya isteğinde gönderenin adı/IP adresi, dosya adları ve toplam boyut ekranda gösterilir. Phoenix, kullanıcı Kabul Et demeden gelen dosyanın içeriğini kaydetmez. Kabul edilen dosyalar Downloads/Phoenix Paylaşımları klasörüne yazılır (bu konum kullanılamıyorsa uygulamanın harici dosya alanına kaydedilebilir).</p>
+<h2>Aktarım güvenliği için önemli uyarı</h2>
+<p>Phoenix alım sunucusu HTTP kullanır; bu yöndeki dosya içeriği yerel ağ üzerinde şifrelenmez. Bu nedenle Yakın Paylaşım'ı yalnızca güvendiğiniz, özel Wi-Fi ağlarında kullanın; herkese açık veya güvenmediğiniz ağlarda dosya almayın. HTTPS kullanan karşı cihaza gönderimde Phoenix, duyurulan sertifika parmak izini doğrular ve kendi TLS istemci sertifikasını sunar. Ağda görünen cihaz adı tek başına kimlik doğrulama değildir; beklemediğiniz gelen dosya tekliflerini reddedin.</p>
+<h2>Reklamlar ve Google AdMob</h2>
+<p>Project Phoenix, Google AdMob aracılığıyla banner reklamlar gösterebilir. Reklam SDK'sı reklam sunumu, ölçümü, güvenliği ve kötüye kullanımın önlenmesi için IP adresi, cihaz/uygulama bilgileri, reklam kimliği veya benzeri tanımlayıcılar, reklam etkileşimi ve teşhis bilgileri gibi verileri işleyebilir. Verilerin işlenme biçimi Google'ın hizmet koşullarına ve gizlilik açıklamalarına tabidir. Ayrıntılar: <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a> ve <a href="https://support.google.com/admob/answer/6128543">AdMob ve veri kullanımı</a>.</p>
+<p>Gerekli bölgelerde Google User Messaging Platform (UMP) üzerinden onay mesajı gösterilir. Kullanıcı, uygulamadaki gizlilik menüsünden UMP tarafından gerekli kılınan reklam gizliliği tercihlerini yeniden açabilir. Reklam kişiselleştirme seçenekleri kullanıcının bulunduğu bölge ve verdiği onaya bağlıdır.</p>
+<h2>Veri paylaşımı ve üçüncü taraflar</h2>
+<p>Yakın Paylaşım dosyaları doğrudan seçilen yerel ağ cihazına iletir; Phoenix içinde merkezi bir bulut aktarım sunucusu bulunmaz. Reklam sunumu için Google AdMob ayrı bir hizmet sağlayıcı olarak uygulamayla etkileşir. Alıcı cihazın kendi işletim sistemi ve uygulaması, aktarılan dosyayı kendi depolama alanında saklayabilir.</p>
+<h2>APK kurulum ve ZIP önizleme</h2>
+<p>Bir APK dosyası açıldığında Android'in sistem paket yükleyicisi kullanılır; gerekirse kullanıcıdan bilinmeyen kaynaklardan yükleme izni istenir ve kurulum için Android onayı gerekir. Phoenix sessiz kurulum yapmaz. ZIP önizlemesi dosya ve klasör adlarını/boyutlarını cihaz üzerinde gösterir; çıkarma işlemi kullanıcı tarafından ayrıca başlatılır.</p>
+<h2>İzinleri yönetme</h2>
+<p>Kullanıcı Android ayarlarından Tüm dosyalara erişim veya uygulama izinlerini kapatabilir. Yakın Paylaşım ekranı kapatıldığında Phoenix keşif ve alım sunucusunu durdurur. Uygulama kaldırıldığında uygulamanın özel alanındaki yerel tercihler ve TLS kimlik dosyaları Android tarafından silinir; daha önce paylaşılan veya indirilen dosyalar ortak Downloads klasöründe kalabilir.</p>
+<h2>Çocukların gizliliği</h2>
+<p>Project Phoenix kullanıcı hesabı oluşturmaz. Uygulama çocuklara yönelik olarak tasarlanmamıştır; reklam ayarları ve onay uygulanan bölgesel kurallara göre yürütülür. Kullanıcıların dosya göndermeden önce alıcı cihazı ve dosya içeriğini kontrol etmesi gerekir.</p>
+<h2>İletişim</h2>
+<p>Geliştirici iletişim e-postası: <strong>ulfet007@gmail.com</strong></p>
+</body></html>
